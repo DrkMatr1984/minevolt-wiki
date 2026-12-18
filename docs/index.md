@@ -1,6 +1,6 @@
-# Welcome to MkDocs
+# Welcome to Minevolt Wiki!
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+For full documentation visit [wiki.minevolt.net](https://wiki.minevolt.net).
 
 ## Commands
 
