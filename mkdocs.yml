@@ -1,1 +1,9 @@
-site_name: My Docs
+site_name: Minevolt-Wiki
+repo_url: https://github.com
+repo_name: DrkMatr1984/minevolt-wiki
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  features:
+    - content.action.edit
