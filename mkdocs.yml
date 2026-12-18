@@ -2,6 +2,8 @@ site_name: Minevolt-Wiki
 repo_url: https://github.com/DrkMatr1984/minevolt-wiki
 repo_name: DrkMatr1984/minevolt-wiki
 edit_uri: edit/main/docs/
+extra:
+  homepage: https://minevolt.net
 
 theme:
   name: material
