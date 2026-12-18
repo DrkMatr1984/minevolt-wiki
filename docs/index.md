@@ -1,6 +1,6 @@
 # Welcome to Minevolt Wiki!
 
-For full documentation visit [wiki.minevolt.net](https://wiki.minevolt.net).
+To contribute, visit [Minevolt-Wiki's Github](https://github.com/DrkMatr1984/minevolt-wiki/)
 
 ## Commands
 
